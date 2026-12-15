@@ -2,23 +2,30 @@
   "schema": 1,
   "name": "@aiapi/dsh-customizations",
   "latest": {
-    "version": "1.11.1",
+    "version": "1.11.2",
     "tarball": "latest.tgz",
-    "versioned": "aiapi-customizations-1.11.1.tgz",
+    "versioned": "aiapi-customizations-1.11.2.tgz",
     "spec": "https://fengfeng1021.github.io/aiapi-dsh-plugin/latest.tgz",
-    "sha256": "dde85544927add0d9e770648d4ea6c4ed17ddfc88e3e603680a024b60c8b6ab9",
+    "sha256": "7ec2fdc1403fdac6d4869089ff68b743624f955430b7c5901fe16cd51f7c7ec4",
     "engines": {
       "dsh": ">=0.2.1-rc.2 <0.4.0"
     },
-    "publishedAt": "2026-11-10T02:22:51.467Z",
-    "notes": "回復單一 AIAPI 供應商：Claude 與其他模型都掛在同一張卡（AIAPI 會把 chat/completions 轉成 Anthropic 上游）；1.11.0 留下的 aiapi-claude 自動收回",
+    "publishedAt": "2026-12-15T05:34:22.199Z",
+    "notes": "修復已知錯誤",
     "zip": {
       "file": "latest.zip",
-      "bytes": 5787892,
-      "sha256": "485ab1f11029701e1133cc3cd7f9f7d1e3efbb3e0f7e95a498873f4506d77b76"
-    }
+      "bytes": 5788099,
+      "sha256": "c6c72d1d8b49d2b5de4eb0bb8de48f4b0a50080b989ac3d4f3073ffc422b9804"
+    },
+    "bytes": 5650667
   },
   "history": [
+    {
+      "version": "1.11.2",
+      "sha256": "7ec2fdc1403fdac6d4869089ff68b743624f955430b7c5901fe16cd51f7c7ec4",
+      "publishedAt": "2026-12-15T05:34:22.199Z",
+      "notes": "修復已知錯誤"
+    },
     {
       "version": "1.11.1",
       "sha256": "dde85544927add0d9e770648d4ea6c4ed17ddfc88e3e603680a024b60c8b6ab9",
