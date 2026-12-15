@@ -2,23 +2,29 @@
   "schema": 1,
   "name": "@aiapi/dsh-customizations",
   "latest": {
-    "version": "1.11.3",
+    "version": "1.11.4",
     "tarball": "latest.tgz",
-    "versioned": "aiapi-customizations-1.11.3.tgz",
+    "versioned": "aiapi-customizations-1.11.4.tgz",
     "spec": "https://fengfeng1021.github.io/aiapi-dsh-plugin/latest.tgz",
-    "sha256": "3769d7b2d8b7d4321d0ae4ae1323f5d216ba511c0957f58831141be356006e5a",
+    "sha256": "9d552d1389ed533fd42b00b2435335f859bd9e75cce9c873e72a955605b76e13",
     "engines": {
       "dsh": ">=0.2.1-rc.2 <0.4.0"
     },
-    "publishedAt": "2026-12-15T08:35:55.284Z",
-    "notes": "OpenCode Go 供應商補上 x-opencode-session（修 400 MissingSessionID）；AIAPI 供應商清掉殘留的 session header",
+    "publishedAt": "2026-12-15T10:08:50.449Z",
+    "notes": "OpenCode Go 的模型選擇改成跟 AIAPI 相同的介面（同一張卡、同一個挑選器）",
     "zip": {
       "file": "latest.zip",
-      "bytes": 5793541,
-      "sha256": "e41b2e0f9c70307886595b1fddb19bcf19fc807f08c4de5cd09c570c9557c4ed"
+      "bytes": 5794865,
+      "sha256": "d81c08d85457cc3fcbb75ad40c64802d38c6e8d739ba49d408d37f137176af8e"
     }
   },
   "history": [
+    {
+      "version": "1.11.4",
+      "sha256": "9d552d1389ed533fd42b00b2435335f859bd9e75cce9c873e72a955605b76e13",
+      "publishedAt": "2026-12-15T10:08:50.449Z",
+      "notes": "OpenCode Go 的模型選擇改成跟 AIAPI 相同的介面（同一張卡、同一個挑選器）"
+    },
     {
       "version": "1.11.3",
       "sha256": "3769d7b2d8b7d4321d0ae4ae1323f5d216ba511c0957f58831141be356006e5a",
@@ -132,12 +138,6 @@
       "sha256": "8d1e397813739dfc915c0395c3450998022c7bc34c9350f3a6b842ce1b811156",
       "publishedAt": "2026-10-30T15:35:19.836Z",
       "notes": "插件頁新增「推薦插件」清單：上下文儀表板、對話軌跡牆、右側檔案欄、手機遠端、任務看板、效能觀測，每列附可複製的安裝規格"
-    },
-    {
-      "version": "1.9.19",
-      "sha256": "0da9e59acda1a88e6fe4dd72bb7609942169bbfd455c5d1dd75b774bccfc6722",
-      "publishedAt": "2026-10-30T15:33:57.537Z",
-      "notes": "白話回覆再收緊：套件名、設定檔名、開關欄位名、縮寫（TTFT、Overhead、Tool Schemas）一律先講人話，識別碼只能放在括號裡；螢幕上的欄位標籤不算解釋"
     }
   ]
 }
