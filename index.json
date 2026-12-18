@@ -2,23 +2,29 @@
   "schema": 1,
   "name": "@aiapi/dsh-customizations",
   "latest": {
-    "version": "1.11.4",
+    "version": "1.11.5",
     "tarball": "latest.tgz",
-    "versioned": "aiapi-customizations-1.11.4.tgz",
+    "versioned": "aiapi-customizations-1.11.5.tgz",
     "spec": "https://fengfeng1021.github.io/aiapi-dsh-plugin/latest.tgz",
-    "sha256": "9d552d1389ed533fd42b00b2435335f859bd9e75cce9c873e72a955605b76e13",
+    "sha256": "1d990a8c6f830413fa73067645cb415d48e02e1176b37fe804262744f3e75060",
     "engines": {
       "dsh": ">=0.2.1-rc.2 <0.4.0"
     },
-    "publishedAt": "2026-12-15T10:08:50.449Z",
-    "notes": "OpenCode Go 的模型選擇改成跟 AIAPI 相同的介面（同一張卡、同一個挑選器）",
+    "publishedAt": "2026-12-18T07:21:50.426Z",
+    "notes": "修好工作區排序：遠端回應 {ok,value} 沒拆、0.3.0 側邊欄的工作區列改成兄弟節點",
     "zip": {
       "file": "latest.zip",
-      "bytes": 5794865,
-      "sha256": "d81c08d85457cc3fcbb75ad40c64802d38c6e8d739ba49d408d37f137176af8e"
+      "bytes": 5797377,
+      "sha256": "5b89e986e7264db1518cdfe836905ff94647746a5c4c10fa9c8078a4f8779a82"
     }
   },
   "history": [
+    {
+      "version": "1.11.5",
+      "sha256": "1d990a8c6f830413fa73067645cb415d48e02e1176b37fe804262744f3e75060",
+      "publishedAt": "2026-12-18T07:21:50.426Z",
+      "notes": "修好工作區排序：遠端回應 {ok,value} 沒拆、0.3.0 側邊欄的工作區列改成兄弟節點"
+    },
     {
       "version": "1.11.4",
       "sha256": "9d552d1389ed533fd42b00b2435335f859bd9e75cce9c873e72a955605b76e13",
@@ -132,12 +138,6 @@
       "sha256": "34bc1f83b7acd559d9c25ef98f48ed48eaf531b2406c25b87aec1527533f1a08",
       "publishedAt": "2026-10-30T15:46:34.789Z",
       "notes": "推薦插件改成真正的一鍵安裝：按「安裝」直接走 DSH 自己的安裝流程（與官方插件頁同一條路），裝完自動啟用，失敗會顯示原因並可重試"
-    },
-    {
-      "version": "1.9.20",
-      "sha256": "8d1e397813739dfc915c0395c3450998022c7bc34c9350f3a6b842ce1b811156",
-      "publishedAt": "2026-10-30T15:35:19.836Z",
-      "notes": "插件頁新增「推薦插件」清單：上下文儀表板、對話軌跡牆、右側檔案欄、手機遠端、任務看板、效能觀測，每列附可複製的安裝規格"
     }
   ]
 }
