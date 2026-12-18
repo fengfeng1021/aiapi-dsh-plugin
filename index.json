@@ -2,23 +2,29 @@
   "schema": 1,
   "name": "@aiapi/dsh-customizations",
   "latest": {
-    "version": "1.11.5",
+    "version": "1.11.6",
     "tarball": "latest.tgz",
-    "versioned": "aiapi-customizations-1.11.5.tgz",
+    "versioned": "aiapi-customizations-1.11.6.tgz",
     "spec": "https://fengfeng1021.github.io/aiapi-dsh-plugin/latest.tgz",
-    "sha256": "1d990a8c6f830413fa73067645cb415d48e02e1176b37fe804262744f3e75060",
+    "sha256": "edda4f0d4c42f6187480ac5c10a8bae41ad8276950acfe1491d45c306957b8b2",
     "engines": {
       "dsh": ">=0.2.1-rc.2 <0.4.0"
     },
-    "publishedAt": "2026-12-18T07:21:50.426Z",
-    "notes": "修好工作區排序：遠端回應 {ok,value} 沒拆、0.3.0 側邊欄的工作區列改成兄弟節點",
+    "publishedAt": "2026-12-18T13:12:24.773Z",
+    "notes": "新增功能：會話右鍵選單「永久刪除會話」（確認後從磁碟移除該會話與其投影快取）",
     "zip": {
       "file": "latest.zip",
-      "bytes": 5797377,
-      "sha256": "5b89e986e7264db1518cdfe836905ff94647746a5c4c10fa9c8078a4f8779a82"
+      "bytes": 5813051,
+      "sha256": "e2d09c1577702f52c75de183c0ef9ac669ba22a47bc41474d90dfa96d1e37c71"
     }
   },
   "history": [
+    {
+      "version": "1.11.6",
+      "sha256": "edda4f0d4c42f6187480ac5c10a8bae41ad8276950acfe1491d45c306957b8b2",
+      "publishedAt": "2026-12-18T13:12:24.773Z",
+      "notes": "新增功能：會話右鍵選單「永久刪除會話」（確認後從磁碟移除該會話與其投影快取）"
+    },
     {
       "version": "1.11.5",
       "sha256": "1d990a8c6f830413fa73067645cb415d48e02e1176b37fe804262744f3e75060",
@@ -132,12 +138,6 @@
       "sha256": "c51c9440410b0cd0d10ac743d99602c24ab3cac7a94f7abe263a23cf0ee753b8",
       "publishedAt": "2026-10-30T16:04:40.437Z",
       "notes": "修正一鍵安裝的錯誤：介面要先宣告會用到 DSH 的安裝服務，否則讀取時直接報 cannot get property 錯誤；現在已宣告"
-    },
-    {
-      "version": "1.9.21",
-      "sha256": "34bc1f83b7acd559d9c25ef98f48ed48eaf531b2406c25b87aec1527533f1a08",
-      "publishedAt": "2026-10-30T15:46:34.789Z",
-      "notes": "推薦插件改成真正的一鍵安裝：按「安裝」直接走 DSH 自己的安裝流程（與官方插件頁同一條路），裝完自動啟用，失敗會顯示原因並可重試"
     }
   ]
 }
